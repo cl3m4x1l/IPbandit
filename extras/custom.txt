@@ -25,6 +25,3 @@ https://rules.emergingthreats.net/fwrules/emerging-Block-IPs.txt
 https://www.binarydefense.com/banlist.txt
 https://www.blocklist.de/downloads/export-ips_all.txt
 https://www.spamhaus.org/drop/drop.txt
-http://blocklist.greensnow.co/greensnow.txt
-https://iplists.firehol.org/files/sslproxies.ipset
-https://iplists.firehol.org/files/botscout.ipset
